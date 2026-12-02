@@ -4,6 +4,9 @@
 Writes a single one-sentence product review of being an adult to
 /output/entry.txt. One line, no trailing newline, so the file holds
 exactly the review text.
+
+Gate: one sentence, at most 25 words, 1-160 characters; no trailing
+newline so the file is exactly the review and nothing else.
 """
 
 import os
