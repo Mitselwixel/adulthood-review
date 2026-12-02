@@ -16,7 +16,6 @@ LINE = "Five stars for staying up late with no bedtime, one star because now I p
 
 def main():
     os.makedirs("/output", exist_ok=True)
-    os.chmod("/output", 0o755)
     with open("/output/entry.txt", "w", encoding="utf-8", newline="") as f:
         f.write(LINE)
     os.chmod("/output/entry.txt", 0o644)
